@@ -22,3 +22,7 @@
   <br>
   <a href="https://discord.gg/fnsWGDy2mm"><img src="https://img.shields.io/badge/Discord-2f2f2f?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
+
+## All the latest working scripts here
+
+➡️ https://github.com/BuddyChewChew/My-Streams
