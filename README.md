@@ -22,7 +22,7 @@
   <br>
   <a href="https://discord.gg/fnsWGDy2mm"><img src="https://img.shields.io/badge/Discord-2f2f2f?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <br>
-⭐⭐⭐<a href="https://github.com/BuddyChewChew/My-Streams#playlists-and-repos-updated-123126"> ⭐⭐⭐ All the latest working playlists here</a>
+⭐⭐⭐<a href="https://github.com/BuddyChewChew/My-Streams#playlists-and-repos-updated-123126">All the latest working playlists here</a>  ⭐⭐⭐
 </p>
 
 
